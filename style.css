@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ─── Global Styling ───────────────────────────────────────── */
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
+}
+
+.stApp {
+    background: #0b0f17 !important;
+    color: #f3f4f6 !important;
+}
+
+.main .block-container {
+    padding-top: 2rem !important;
+    padding-bottom: 4rem !important;
+    max-width: 900px !important;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+[data-testid="stToolbar"] { display: none !important; }
+[data-testid="stSidebar"] { display: none !important; }
+
+/* ─── Typography ─────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+}
+
+p, span, li, div, label {
+    color: #9ca3af !important;
+}
+
+.stMarkdown p, .stMarkdown li {
+    color: #d1d5db !important;
+    line-height: 1.65 !important;
+    font-size: 0.938rem !important;
+}
+
+/* ─── Modern File Uploader Dropzone ──────────────────────── */
+[data-testid="stFileUploaderDropzone"] {
+    background: rgba(17, 24, 39, 0.6) !important;
+    border: 1.5px dashed #374151 !important;
+    border-radius: 16px !important;
+    padding: 2.5rem 1.5rem !important;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: #6366f1 !important;
+    background: rgba(31, 41, 55, 0.8) !important;
+    box-shadow: 0 0 25px rgba(99, 102, 241, 0.15) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+    color: #9ca3af !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    padding: 0.6rem 1.4rem !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3) !important;
+    transition: all 0.2s ease !important;
+    text-decoration: none !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.45) !important;
+    background: linear-gradient(135deg, #4f46e5, #4338ca) !important;
+}
+
+/* Hide Streamlit default small upload labels */
+[data-testid="stFileUploaderDropzone"] small,
+[data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderDropzoneInstructions"] {
+    display: none !important;
+}
+
+/* ─── Sleek Tabs ─────────────────────────────────────────── */
+[data-testid="stTabs"] [data-baseweb="tab-list"] {
+    background: rgba(17, 24, 39, 0.5) !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 12px !important;
+    padding: 4px !important;
+    gap: 4px !important;
+}
+
+button[data-baseweb="tab"] {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.6rem 1.1rem !important;
+    transition: all 0.2s ease !important;
+}
+
+button[data-baseweb="tab"] p,
+button[data-baseweb="tab"] div,
+button[data-baseweb="tab"] span {
+    color: #9ca3af !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    background: #1f2937 !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3) !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] p,
+button[data-baseweb="tab"][aria-selected="true"] div,
+button[data-baseweb="tab"][aria-selected="true"] span {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* ─── Buttons ────────────────────────────────────────────── */
+.stButton > button {
+    background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    padding: 0.6rem 1.4rem !important;
+    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.25) !important;
+    transition: all 0.2s ease !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4) !important;
+}
+
+[data-testid="stDownloadButton"] button {
+    background: #1f2937 !important;
+    color: #f3f4f6 !important;
+    border: 1px solid #374151 !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    transition: all 0.2s ease !important;
+}
+
+[data-testid="stDownloadButton"] button:hover {
+    background: #374151 !important;
+    border-color: #4b5563 !important;
+}
+
+/* ─── Form Inputs & Textarea ─────────────────────────────── */
+textarea, [data-testid="stTextInput"] input {
+    background: #111827 !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 12px !important;
+    color: #f3f4f6 !important;
+    font-size: 0.938rem !important;
+    padding: 0.75rem 1rem !important;
+    transition: all 0.2s ease !important;
+}
+
+textarea:focus, [data-testid="stTextInput"] input:focus {
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+}
+
+textarea::placeholder { color: #6b7280 !important; }
+
+/* ─── Code Tags & Badges ─────────────────────────────────── */
+code {
+    background: rgba(99, 102, 241, 0.12) !important;
+    color: #a5b4fc !important;
+    border: 1px solid rgba(99, 102, 241, 0.25) !important;
+    border-radius: 6px !important;
+    padding: 0.2rem 0.55rem !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+}
+
+/* ─── Progress Bar ───────────────────────────────────────── */
+[data-testid="stProgressBar"] {
+    background: #1f2937 !important;
+    border-radius: 99px !important;
+    height: 8px !important;
+}
+
+[data-testid="stProgressBar"] > div > div > div {
+    background: linear-gradient(90deg, #6366f1, #818cf8) !important;
+    border-radius: 99px !important;
+}
+
+/* ─── Alerts & Callouts ─────────────────────────────────── */
+[data-testid="stAlert"] {
+    background: #111827 !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 12px !important;
+    color: #d1d5db !important;
+}
+
+/* ─── Dividers ───────────────────────────────────────────── */
+hr {
+    border-color: #1f2937 !important;
+    margin: 1.5rem 0 !important;
+}
